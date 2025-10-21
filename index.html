@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>EPS Scan & Decision Process — Participant Handout (Letter 8.5×11, fixed v2)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0F172A; --mute:#475569; --border:#E5E7EB; --bg:#FFFFFF;
+    --teal:#0F766E; --shade:#F1FAF9; --warn:#FEF3C7;
+  }
+  @page{ size: Letter; margin: 0.75in; }
+  *{ box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  body{
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+    color:var(--ink); background:var(--bg); line-height:1.35; font-size:11.25pt;
+  }
+  h1{ font-family:"Merriweather", Georgia, "Times New Roman", serif; font-size:20pt; line-height:1.2; margin:0 0 .3rem 0; }
+  h2{ font-size:13.5pt; margin:.9rem 0 .35rem; padding-bottom:.15rem; border-bottom:2px solid var(--border); }
+  h3{ font-size:12pt; margin:.6rem 0 .25rem; }
+  .tiny{ font-size:9.5pt; color:var(--mute); }
+  .small{ font-size:10.25pt; color:var(--mute); }
+  .pill{ display:inline-block; background:var(--teal); color:#fff; padding:.18rem .5rem; border-radius:999px; font-weight:600; font-size:10pt; letter-spacing:.2px; }
+  .titlebar{ display:flex; justify-content:space-between; align-items:flex-end; gap:1rem; margin-bottom:.35rem; }
+
+  .box{
+    border:1.5px solid var(--border); border-radius:8px; padding:.6rem .7rem; margin:.45rem 0;
+    break-inside:avoid; page-break-inside:avoid;
+  }
+  .section{ break-inside:avoid; page-break-inside:avoid; }      /* keep heading + box together */
+  .shade{ background:var(--shade); border-color:#D7F0EB; }
+  .warn{ background:var(--warn); }
+  .line{ border-bottom:1px dashed var(--border); height:1.05rem; margin:.15rem 0; }
+  .hr{ height:1px; background:var(--border); margin:.4rem 0 .55rem; }
+  .checkline{ display:flex; align-items:center; gap:.4rem; margin:.2rem 0; }
+  .checkline input{ width:12px; height:12px }
+  .pb{ break-before:page; page-break-before:always; }          /* start new page for a section */
+
+  @media print{
+    h2{ break-after:avoid; page-break-after:avoid; }           /* don't orphan headings */
+    .box,.section,.line,.hr{ break-inside:avoid; page-break-inside:avoid; }
+    a[href]:after{content:"";}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== PAGE 1 ===== -->
+<div class="titlebar">
+  <div>
+    <span class="pill">Facilitation Handout</span>
+    <h1>EPS Scan & Decision Process</h1>
+    <div class="small">Session: Burnout & Compassion Fatigue in Social Work</div>
+  </div>
+  <div class="tiny" style="text-align:right">
+    Course: ETHICS SSS 740<br/>
+    Facilitator: ____________________<br/>
+    Date: ____ / ____ / ______
+  </div>
+</div>
+
+<div class="section">
+  <div class="box shade">
+    <strong>Purpose.</strong> Apply a ranked ethics scan and a simple decision path to a realistic practice dilemma. Use this sheet during triad work (Navigator • Caller • Supervisor).
+  </div>
+</div>
+
+<div class="section">
+  <h2>1) Case (read once, then keep visible)</h2>
+  <div class="box">
+    <p><strong>Jasmin</strong> is six weeks into overnight shifts on a crisis line. She reports <em>exhaustion</em> and says she is “<em>going numb</em>.” To meet <strong>handle-time targets</strong>, she begins <strong>rushing complex calls</strong> and <strong>skips debriefs</strong>. A caller later emails: “I felt <em>dismissed</em>.”</p>
+    <p class="small"><strong>Pressures:</strong> high volume; time quotas; limited supervisor coverage. &nbsp; <strong>Ethical risks:</strong> <em>competence, quality of care</em>, foreseeable harm from perfunctory help.</p>
+    <div class="small" style="margin-top:.3rem;">Your setting notes (optional):</div>
+    <div class="line"></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>2) Ethical Principles Screen (EPS) — ranked scan</h2>
+  <p class="small">Start at #1 and move down. Circle the <strong>highest</strong> principle most at stake <em>right now</em>. Choose an action that best honors that principle without seriously violating the others.</p>
+
+  <div class="box">
+    <ol style="margin:.2rem 0 .2rem 1.1rem;">
+      <li><strong>Protect life</strong> — Imminent risk of serious harm? What reduces that risk most reliably now?</li>
+      <li><strong>Priority to the most vulnerable / equity</strong> — Who is most harmed by a rushed or coercive response?</li>
+      <li><strong>Autonomy &amp; freedom</strong> — How do we include the person in decisions and avoid unnecessary coercion?</li>
+      <li><strong>Least harm</strong> — Which option reduces foreseeable harms the most?</li>
+      <li><strong>Quality of life / service</strong> — Does this allow adequate, not superficial, help?</li>
+      <li><strong>Privacy &amp; confidentiality</strong> — What must be shared? What can be protected?</li>
+      <li><strong>Truthfulness &amp; full disclosure</strong> — Can we be transparent about limits, decisions, and next steps?</li>
+    </ol>
+
+    <label class="checkline small"><input type="checkbox"> Protect life</label>
+    <label class="checkline small"><input type="checkbox"> Priority to vulnerable</label>
+    <label class="checkline small"><input type="checkbox"> Autonomy</label>
+    <label class="checkline small"><input type="checkbox"> Least harm</label>
+    <label class="checkline small"><input type="checkbox"> Quality</label>
+    <label class="checkline small"><input type="checkbox"> Privacy</label>
+    <label class="checkline small"><input type="checkbox"> Truthfulness</label>
+    <div class="small" style="margin-top:.25rem;">Why (1–2 lines):</div>
+    <div class="line"></div>
+  </div>
+</div>
+
+<!-- ===== PAGE 2 starts here: container keeps heading + box together ===== -->
+<div class="section pb">
+  <h2>3) Decision Steps — one-page path to action</h2>
+  <div class="box">
+    <h3>A. Facts (no guesses)</h3>
+    <ul class="small" style="margin:.2rem 0 .1rem 1rem;">
+      <li>Risk (intent/means/timeframe): ____________________________________</li>
+      <li>Current functioning & supports: ___________________________________</li>
+      <li>Constraints (staffing/metrics/policy): ______________________________</li>
+    </ul>
+
+    <h3>B. Stakeholders (who is affected now)</h3>
+    <div class="small">
+      <label class="checkline"><input type="checkbox"> Caller/client</label>
+      <label class="checkline"><input type="checkbox"> Worker (Jasmin)</label>
+      <label class="checkline"><input type="checkbox"> Supervisor/team</label>
+      <label class="checkline"><input type="checkbox"> Agency</label>
+      <label class="checkline"><input type="checkbox"> Mobile crisis/partners</label>
+      <label class="checkline"><input type="checkbox"> Public safety/other</label>
+    </div>
+
+    <h3>C. Options (generate 3)</h3>
+    <div class="line"></div><div class="line"></div><div class="line"></div>
+
+    <h3>D. Map to principles & virtues</h3>
+    <div class="small">
+      <div style="color:var(--teal);font-weight:600;" class="tiny">Principles</div>
+      <label class="checkline"><input type="checkbox"> Protect life</label>
+      <label class="checkline"><input type="checkbox"> Priority to vulnerable</label>
+      <label class="checkline"><input type="checkbox"> Autonomy</label>
+      <label class="checkline"><input type="checkbox"> Least harm</label>
+      <label class="checkline"><input type="checkbox"> Quality</label>
+      <label class="checkline"><input type="checkbox"> Privacy</label>
+      <label class="checkline"><input type="checkbox"> Truthfulness</label>
+    </div>
+    <div class="small" style="margin-top:.2rem;">
+      <div style="color:var(--teal);font-weight:600;" class="tiny">Virtues</div>
+      <label class="checkline"><input type="checkbox"> Prudence (know limits)</label>
+      <label class="checkline"><input type="checkbox"> Courage (speak up)</label>
+      <label class="checkline"><input type="checkbox"> Honesty (accurate notes)</label>
+      <label class="checkline"><input type="checkbox"> Compassion (attunement)</label>
+    </div>
+    <div class="small" style="margin-top:.2rem;">
+      <div style="color:var(--teal);font-weight:600;" class="tiny">Pick one</div>
+      <div class="box" style="padding:.35rem .5rem;">Decision: <strong>A / B / C</strong></div>
+    </div>
+
+    <h3>E. One-sentence justification</h3>
+    <div class="box warn" style="border-radius:6px;">
+      <em>We chose <u>[option]</u> because it best upholds <u>[top EPS principle]</u> while limiting harm to <u>[principle(s)]</u>; we attempted <u>[least-invasive steps]</u> and will <u>[monitor step & time]</u>.</em>
+    </div>
+
+    <h3>F. Monitor (what happens next & when)</h3>
+    <ul class="small" style="margin:.2rem 0 .1rem 1rem;">
+      <li>Immediate follow-up: _____________________________________________</li>
+      <li>Supervisor consult scheduled: ____ / ____ at __________</li>
+      <li>Re-evaluate metric/workflow issue by: ____ / ____ with __________</li>
+    </ul>
+
+    <div class="hr"></div>
+
+    <h3>G. Documentation mini-template</h3>
+    <ul class="small" style="margin:.2rem 0 .1rem 1rem;">
+      <li>Risk summary (concise): __________________________________________</li>
+      <li>EPS priority & rationale: _________________________________________</li>
+      <li>Steps attempted (least-invasive first): ____________________________</li>
+      <li>Consultation (who/when): _________________________________________</li>
+      <li>Decision & plan: _________________________________________________</li>
+      <li>Follow-up & review date: _________________________________________</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <h2>4) “Least-Invasive First” Action Ladder</h2>
+  <div class="box">
+    <h3 style="margin-top:0;">Green — Collaborative safety (no imminent risk)</h3>
+    <ul class="small" style="margin:.2rem 0 .1rem 1rem;">
+      <li>Slow pace; summarize & reflect; clarify needs.</li>
+      <li><strong>Safety plan</strong> (means-reduction steps, supports, call-back plan).</li>
+      <li>Warm hand-off (local crisis center, peer, on-call clinician) if available.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3 style="margin-top:0;">Amber — Elevating concern (partial collaboration)</h3>
+    <ul class="small" style="margin:.2rem 0 .1rem 1rem;">
+      <li><strong>Bring in supervisor</strong> on the line; add a <strong>buddy</strong> for next shift.</li>
+      <li>Extend call time for safety tasks; <strong>document rationale</strong>.</li>
+      <li>Attempt <strong>mobile crisis</strong> if accessible and agreed.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3 style="margin-top:0;">Red — Imminent risk / no collaboration</h3>
+    <ul class="small" style="margin:.2rem 0 .1rem 1rem;">
+      <li>Escalate using the <strong>least coercive</strong> effective measure; involve supervisor.</li>
+      <li>Coordinate with mobile crisis/911 per protocol.</li>
+      <li><strong>Document</strong> EPS rationale and steps tried.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <h2>5) Option Builder (assemble A/B/C)</h2>
+  <div class="box">
+    <strong>Immediate shift-level</strong>
+    <div class="small">
+      <label class="checkline"><input type="checkbox"> Disclose limits; brief duty adjustment (this shift)</label>
+      <label class="checkline"><input type="checkbox"> Buddy coverage next two overnights</label>
+      <label class="checkline"><input type="checkbox"> Post-call huddle (learning, not blame)</label>
+      <label class="checkline"><input type="checkbox"> Schedule reflective supervision</label>
+    </div>
+  </div>
+  <div class="box">
+    <strong>Caller-focused (least-invasive first)</strong>
+    <div class="small">
+      <label class="checkline"><input type="checkbox"> Slow pacing; validate impact of rushing</label>
+      <label class="checkline"><input type="checkbox"> Means-safety steps; identify adult ally</label>
+      <label class="checkline"><input type="checkbox"> Set call-back time</label>
+      <label class="checkline"><input type="checkbox"> Warm hand-off to local resource</label>
+    </div>
+  </div>
+  <div class="box">
+    <strong>System tweak (short-term)</strong>
+    <div class="small">
+      <label class="checkline"><input type="checkbox"> Flag handle-time rule for high-acuity calls</label>
+      <label class="checkline"><input type="checkbox"> Propose exception/range for complex calls</label>
+      <label class="checkline"><input type="checkbox"> Protect supervision minutes after high-risk contacts</label>
+      <div class="line"></div>
+      <div class="tiny">Add your own:</div>
+      <div class="line"></div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>6) Equity & Bias Checks (30 seconds)</h2>
+  <ul class="box small">
+    <li>Who is most likely to be harmed by a rushed or coercive response here?</li>
+    <li>Would my choice be the same if the caller were a different age, race, language, or gender?</li>
+    <li>Am I substituting policy for judgment because I’m depleted or time-pressured?</li>
+    <li>Have I offered the same collaborative options I’d want for myself or someone I love?</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>7) Quick Glossary</h2>
+  <div class="box">
+    <p class="small"><strong>Burnout</strong> — Work-related strain with <em>exhaustion</em>, <em>detachment</em>, and <em>reduced effectiveness</em>.</p>
+    <p class="small"><strong>Compassion fatigue</strong> — <em>Empathy depletion</em> from repeated exposure to others’ pain.</p>
+    <p class="small"><strong>Secondary traumatic stress (STS)</strong> — Trauma-like <em>intrusion/avoidance/arousal</em> from indirect exposure.</p>
+    <p class="small"><strong>Vicarious trauma (VT)</strong> — Longer-term <em>worldview shifts</em> from repeated trauma material.</p>
+    <p class="small"><strong>Least-invasive first</strong> — Try the <em>least coercive</em> effective step before any forced measure.</p>
+    <div class="hr"></div>
+    <div class="tiny">Prepared for in-class use. This handout supports ethical reasoning; it does not replace agency policy, law, or the NASW Code of Ethics.</div>
+  </div>
+</div>
+
+</body>
+</html>
